@@ -1,0 +1,477 @@
+[
+  {
+    "id": 1,
+    "city_id": 1,
+    "name": "西湖",
+    "lat": 30.2465,
+    "lng": 120.1481,
+    "category": "景区",
+    "tags": [
+      "世界遗产",
+      "湖泊",
+      "船游"
+    ],
+    "highlight": "乘船游湖，观三潭印月，赏西湖十景",
+    "description": "西湖是中国最著名的湖泊之一，有淡妆浓抹总相宜之美誉。景区包含断桥残雪、苏堤春晓、曲院风荷等十景。",
+    "opening_hours": "全天开放（游船 08:00-17:00）",
+    "ticket_info": "免费（船票 55 元）",
+    "recommended_duration": "3-5小时",
+    "avg_rating": 4.9
+  },
+  {
+    "id": 2,
+    "city_id": 1,
+    "name": "灵隐寺",
+    "lat": 30.2372,
+    "lng": 120.092,
+    "category": "景区",
+    "tags": [
+      "寺庙",
+      "佛教",
+      "古迹"
+    ],
+    "highlight": "千年古刹，香火鼎盛，云林禅寺",
+    "description": "灵隐寺是杭州最著名的佛教寺院，始建于东晋，寺内有飞来峰、永福寺等景点。",
+    "opening_hours": "06:30-18:00",
+    "ticket_info": "飞来峰 45 元，灵隐寺 30 元",
+    "recommended_duration": "2-3小时",
+    "avg_rating": 4.7
+  },
+  {
+    "id": 3,
+    "city_id": 1,
+    "name": "龙井村",
+    "lat": 30.228,
+    "lng": 120.098,
+    "category": "景点",
+    "tags": [
+      "茶园",
+      "乡村",
+      "美食"
+    ],
+    "highlight": "中国十大名茶之首产地，茶山骑行、品茶问道",
+    "description": "龙井村位于西湖风景区南侧，是西湖龙井茶的核心产区，保存着完好的茶文化乡村风貌。",
+    "opening_hours": "全天开放",
+    "ticket_info": "免费",
+    "recommended_duration": "2-3小时",
+    "avg_rating": 4.6
+  },
+  {
+    "id": 4,
+    "city_id": 1,
+    "name": "雷峰塔",
+    "lat": 30.2312,
+    "lng": 120.1485,
+    "category": "景区",
+    "tags": [
+      "历史遗迹",
+      "地标",
+      "登塔"
+    ],
+    "highlight": "登塔远眺，西湖全景尽收眼底",
+    "description": "雷峰塔是杭州的标志性建筑之一，新塔建于原址遗址之上，登塔可俯瞰西湖全景。",
+    "opening_hours": "08:00-17:30",
+    "ticket_info": "40 元（建议提前预订）",
+    "recommended_duration": "1.5-2小时",
+    "avg_rating": 4.5
+  },
+  {
+    "id": 5,
+    "city_id": 1,
+    "name": "千岛湖",
+    "lat": 29.9833,
+    "lng": 119.0833,
+    "category": "景区",
+    "tags": [
+      "湖泊",
+      "岛屿",
+      "自驾"
+    ],
+    "highlight": "天下第一秀水，1078个岛屿星罗棋布",
+    "description": "千岛湖是世界上岛屿数量最多的湖泊，水质为国家一级水体，拥有农夫山泉同款水源。",
+    "opening_hours": "08:00-17:00",
+    "ticket_info": "中心湖区 130 元（含游船）",
+    "recommended_duration": "1-2天",
+    "avg_rating": 4.7
+  },
+  {
+    "id": 6,
+    "city_id": 1,
+    "name": "塘栖古镇",
+    "lat": 30.3,
+    "lng": 120.1,
+    "category": "景点",
+    "tags": [
+      "水乡",
+      "古镇",
+      "美食"
+    ],
+    "highlight": "乾隆御赐古镇，枇杷特产",
+    "description": "塘栖是杭州余杭区的大型水乡古镇，保存着大量明清古建筑，是杭州人周末休闲的好去处。",
+    "opening_hours": "全天开放",
+    "ticket_info": "免费",
+    "recommended_duration": "3-4小时",
+    "avg_rating": 4.5
+  },
+  {
+    "id": 7,
+    "city_id": 2,
+    "name": "大熊猫基地",
+    "lat": 30.7405,
+    "lng": 104.152,
+    "category": "景区",
+    "tags": [
+      "亲子",
+      "动物",
+      "科普"
+    ],
+    "highlight": "全球最大熊猫繁育研究基地，与国宝亲密接触",
+    "description": "成都大熊猫繁育研究基地是观赏大熊猫的最佳去处，基地内常年生活着上百只大熊猫及小熊猫。",
+    "opening_hours": "07:30-18:00（17:00 停止入园）",
+    "ticket_info": "55 元（需提前实名预约）",
+    "recommended_duration": "3-5小时",
+    "avg_rating": 4.9
+  },
+  {
+    "id": 8,
+    "city_id": 2,
+    "name": "宽窄巷子",
+    "lat": 30.6596,
+    "lng": 104.0536,
+    "category": "景点",
+    "tags": [
+      "美食",
+      "人文",
+      "夜游"
+    ],
+    "highlight": "最具老成都烟火气的商业古街",
+    "description": "宽窄巷子是成都明清古街的代表，由宽巷子、窄巷子、井巷子三条平行街道组成。",
+    "opening_hours": "全天开放（店铺 10:00-22:00）",
+    "ticket_info": "免费",
+    "recommended_duration": "2-3小时",
+    "avg_rating": 4.6
+  },
+  {
+    "id": 9,
+    "city_id": 2,
+    "name": "武侯祠",
+    "lat": 30.6513,
+    "lng": 104.0426,
+    "category": "景区",
+    "tags": [
+      "三国",
+      "人文",
+      "古迹"
+    ],
+    "highlight": "诸葛亮的祠堂，三国文化圣地",
+    "description": "武侯祠是中国唯一一座君臣合祀祠庙，是纪念诸葛亮及蜀汉君臣最重要的历史遗迹。",
+    "opening_hours": "08:00-20:00（夏季）",
+    "ticket_info": "50 元",
+    "recommended_duration": "2-3小时",
+    "avg_rating": 4.7
+  },
+  {
+    "id": 10,
+    "city_id": 2,
+    "name": "都江堰",
+    "lat": 30.9982,
+    "lng": 103.6137,
+    "category": "景区",
+    "tags": [
+      "世界遗产",
+      "水利工程",
+      "古迹"
+    ],
+    "highlight": "世界唯一还在使用的古代大型水利工程",
+    "description": "都江堰始建于公元前256年，由秦国蜀郡太守李冰父子率众修建，至今仍灌溉着成都平原。",
+    "opening_hours": "08:00-18:00",
+    "ticket_info": "90 元（含全部景区）",
+    "recommended_duration": "3-4小时",
+    "avg_rating": 4.9
+  },
+  {
+    "id": 11,
+    "city_id": 2,
+    "name": "青城山",
+    "lat": 30.89,
+    "lng": 103.5333,
+    "category": "景区",
+    "tags": [
+      "道教",
+      "自然风光",
+      "徒步"
+    ],
+    "highlight": "青城天下幽，中国四大道教名山之首",
+    "description": "青城山是全球道教的发源地之一，主峰海拔1260米，以幽著称。",
+    "opening_hours": "08:00-18:00",
+    "ticket_info": "前山 60 元，后山 20 元",
+    "recommended_duration": "1-2天",
+    "avg_rating": 4.8
+  },
+  {
+    "id": 12,
+    "city_id": 3,
+    "name": "秦始皇兵马俑",
+    "lat": 34.3844,
+    "lng": 109.2785,
+    "category": "景区",
+    "tags": [
+      "世界遗产",
+      "历史",
+      "人文"
+    ],
+    "highlight": "世界第八大奇迹，两千年前的地下军团",
+    "description": "兵马俑是秦始皇陵的陪葬坑，出土了数千个真人大小的陶俑。",
+    "opening_hours": "08:30-18:30",
+    "ticket_info": "120 元（建议提前预约）",
+    "recommended_duration": "3-4小时",
+    "avg_rating": 4.9
+  },
+  {
+    "id": 13,
+    "city_id": 3,
+    "name": "大雁塔",
+    "lat": 34.2192,
+    "lng": 108.9603,
+    "category": "景区",
+    "tags": [
+      "佛教",
+      "古迹",
+      "地标"
+    ],
+    "highlight": "玄奘翻译经书之地，登塔俯瞰古城",
+    "description": "大雁塔是唐代长安城内的著名佛塔，为玄奘法师主持建造，用于保存从印度带回的佛经。",
+    "opening_hours": "08:00-18:30",
+    "ticket_info": "50 元（登塔另加 25 元）",
+    "recommended_duration": "2-3小时",
+    "avg_rating": 4.7
+  },
+  {
+    "id": 14,
+    "city_id": 3,
+    "name": "西安城墙",
+    "lat": 34.2645,
+    "lng": 108.9425,
+    "category": "景区",
+    "tags": [
+      "历史遗迹",
+      "骑行",
+      "地标"
+    ],
+    "highlight": "中国现存最完整的古代城垣，骑行一周13.7km",
+    "description": "西安城墙建于明朝洪武年间，城墙厚12米，周长13.74公里，可骑自行车环城一周。",
+    "opening_hours": "08:00-22:00（南门）",
+    "ticket_info": "54 元",
+    "recommended_duration": "2-4小时",
+    "avg_rating": 4.8
+  },
+  {
+    "id": 15,
+    "city_id": 3,
+    "name": "大唐不夜城",
+    "lat": 34.218,
+    "lng": 108.95,
+    "category": "景点",
+    "tags": [
+      "夜景",
+      "演出",
+      "人文"
+    ],
+    "highlight": "璀璨灯光秀，打卡西安夜颜值巅峰",
+    "description": "大唐不夜城以盛唐文化为主题，夜景璀璨，全程约2.1公里，每晚上演各类唐风演出。",
+    "opening_hours": "全天开放（演出 19:00-22:00）",
+    "ticket_info": "免费",
+    "recommended_duration": "2-3小时（夜间）",
+    "avg_rating": 4.8
+  },
+  {
+    "id": 16,
+    "city_id": 4,
+    "name": "洱海",
+    "lat": 25.61,
+    "lng": 100.2676,
+    "category": "景区",
+    "tags": [
+      "湖泊",
+      "骑行",
+      "摄影"
+    ],
+    "highlight": "云南第二大淡水湖，环湖骑行120km，一步一景",
+    "description": "洱海是云南第二大淡水湖，形似人耳，湖周风光秀丽，是大理风花雪月四大名景之一。",
+    "opening_hours": "全天开放",
+    "ticket_info": "免费",
+    "recommended_duration": "1-2天（环湖骑行）",
+    "avg_rating": 4.8
+  },
+  {
+    "id": 17,
+    "city_id": 4,
+    "name": "大理古城",
+    "lat": 25.6065,
+    "lng": 100.2676,
+    "category": "景点",
+    "tags": [
+      "人文",
+      "夜游",
+      "美食"
+    ],
+    "highlight": "南诏古都，洋人街，人民路，感受白族风情",
+    "description": "大理古城始建于明洪武十五年，是中国首批24个历史文化名城之一。",
+    "opening_hours": "全天开放",
+    "ticket_info": "免费",
+    "recommended_duration": "3-4小时",
+    "avg_rating": 4.6
+  },
+  {
+    "id": 18,
+    "city_id": 5,
+    "name": "栈桥",
+    "lat": 36.0671,
+    "lng": 120.3826,
+    "category": "景区",
+    "tags": [
+      "地标",
+      "海滨",
+      "历史"
+    ],
+    "highlight": "青岛百年地标，回澜阁飞檐翘角",
+    "description": "栈桥是青岛的标志性建筑，始建于1892年，全长440米，桥尽头回澜阁飞檐翘角。",
+    "opening_hours": "全天开放",
+    "ticket_info": "免费",
+    "recommended_duration": "1小时",
+    "avg_rating": 4.6
+  },
+  {
+    "id": 19,
+    "city_id": 5,
+    "name": "崂山",
+    "lat": 36.17,
+    "lng": 120.47,
+    "category": "景区",
+    "tags": [
+      "道教",
+      "自然风光",
+      "徒步"
+    ],
+    "highlight": "海上名山第一，道教全真派发祥地",
+    "description": "崂山是中国海岸线上的最高峰，海拔1132.7米，有海上名山第一之称。",
+    "opening_hours": "06:00-19:00（旺季）",
+    "ticket_info": "巨峰 90 元，流清 70 元",
+    "recommended_duration": "4-8小时",
+    "avg_rating": 4.7
+  },
+  {
+    "id": 20,
+    "city_id": 6,
+    "name": "张家界国家森林公园",
+    "lat": 29.117,
+    "lng": 110.479,
+    "category": "景区",
+    "tags": [
+      "世界遗产",
+      "自然风光",
+      "徒步"
+    ],
+    "highlight": "三千奇峰拔地而起，电影阿凡达取景地",
+    "description": "张家界是中国第一个国家森林公园，以独特的石英砂岩峰林地貌闻名。",
+    "opening_hours": "08:00-18:00",
+    "ticket_info": "225 元（含百龙天梯）",
+    "recommended_duration": "2-3天",
+    "avg_rating": 4.9
+  },
+  {
+    "id": 21,
+    "city_id": 7,
+    "name": "漓江",
+    "lat": 25.2744,
+    "lng": 110.29,
+    "category": "景区",
+    "tags": [
+      "漓江",
+      "船游",
+      "摄影"
+    ],
+    "highlight": "桂林山水甲天下，乘船漂流百里画廊",
+    "description": "漓江是桂林山水的精华，从桂林到阳朔的83公里水路，沿岸奇峰耸立。",
+    "opening_hours": "全天（游船 08:00-10:00 出发）",
+    "ticket_info": "三星船 215 元",
+    "recommended_duration": "4-6小时",
+    "avg_rating": 4.9
+  },
+  {
+    "id": 22,
+    "city_id": 8,
+    "name": "莫高窟",
+    "lat": 40.0408,
+    "lng": 94.6777,
+    "category": "景区",
+    "tags": [
+      "世界遗产",
+      "佛教艺术",
+      "壁画"
+    ],
+    "highlight": "世界最大佛教艺术宝库，千年壁画令人震撼",
+    "description": "莫高窟是世界文化遗产，俗称千佛洞，始建于前秦时期，现存735个洞窟。",
+    "opening_hours": "08:00-18:00（4月-11月）",
+    "ticket_info": "238 元（旺季需提前1个月预约）",
+    "recommended_duration": "4-5小时",
+    "avg_rating": 5.0
+  },
+  {
+    "id": 23,
+    "city_id": 9,
+    "name": "鼓浪屿",
+    "lat": 24.4467,
+    "lng": 118.0669,
+    "category": "景区",
+    "tags": [
+      "世界遗产",
+      "建筑",
+      "文艺"
+    ],
+    "highlight": "海上花园，万国建筑博览会，邂逅慢生活",
+    "description": "鼓浪屿是厦门最大的卫星岛，2017年被列入世界文化遗产。",
+    "opening_hours": "全天（船票 07:00-18:30）",
+    "ticket_info": "上岛需购买船票 35-60 元",
+    "recommended_duration": "1-2天",
+    "avg_rating": 4.8
+  },
+  {
+    "id": 24,
+    "city_id": 10,
+    "name": "蜈支洲岛",
+    "lat": 18.305,
+    "lng": 109.745,
+    "category": "景区",
+    "tags": [
+      "海岛",
+      "潜水",
+      "度假"
+    ],
+    "highlight": "中国的马尔代夫，海水透明度亚洲第一",
+    "description": "蜈支洲岛是海南最热门的海岛，有中国马尔代夫之称，海水清澈见底。",
+    "opening_hours": "08:00-16:30",
+    "ticket_info": "144 元（含往返船票）",
+    "recommended_duration": "1天",
+    "avg_rating": 4.8
+  },
+  {
+    "id": 25,
+    "city_id": 11,
+    "name": "黄山风景区",
+    "lat": 30.1315,
+    "lng": 118.158,
+    "category": "景区",
+    "tags": [
+      "世界遗产",
+      "徒步",
+      "奇松怪石"
+    ],
+    "highlight": "五岳归来不看山，黄山归来不看岳",
+    "description": "黄山是中国最著名的山岳景区，以奇松、怪石、云海、温泉、冬雪五绝闻名于世。",
+    "opening_hours": "06:30-17:30",
+    "ticket_info": "150 元（旺季 190 元）",
+    "recommended_duration": "2-3天",
+    "avg_rating": 4.9
+  }
+]
